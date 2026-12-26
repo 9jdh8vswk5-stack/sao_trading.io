@@ -1,0 +1,4 @@
+Inter and Inter Display (c) The Inter Project Authors (https://github.com/rsms/inter),
+licensed under the SIL Open Font License 1.1 (https://openfontlicense.org).
+Burmese text: the app uses "Myanmar Text" that ships with Windows 10/11
+(C:\Windows\Fonts\mmrtext.ttf), or fonts/NotoSansMyanmar-Regular.ttf if you add it.
